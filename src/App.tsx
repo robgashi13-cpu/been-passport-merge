@@ -16,6 +16,7 @@ const CamerasApp = lazy(() => import("@/cameras/CamerasApp"));
 const TvApp = lazy(() => import("@/tv/TvApp"));
 const KorautoPage = lazy(() => import("@/korauto/KorautoPage"));
 const KorautoksApp = lazy(() => import("@/korautoks/KorautoksApp"));
+const LiveBoardPage = lazy(() => import("@/liveboard/LiveBoardPage"));
 const queryClient = new QueryClient();
 
 function TitleSync() {
@@ -122,6 +123,7 @@ export default function App() {
               />
               <Route path="/korauto" element={<Protected><AppShell><Suspense fallback={<Splash label="Loading KORAUTO" />}><KorautoPage /></Suspense></AppShell></Protected>} />
               <Route path="/korautoks" element={<Protected><AppShell><Suspense fallback={<Splash label="Loading korautoks.com" />}><KorautoksApp /></Suspense></AppShell></Protected>} />
+              <Route path="/liveboard" element={<Protected><AppShell><Suspense fallback={<Splash label="Loading Live Board" />}><LiveBoardPage /></Suspense></AppShell></Protected>} />
               {/* old HQ route */}
               <Route path="/calendar" element={<Protected><AppShell><Suspense fallback={<Splash label="Loading Travel" />}><TravelApp /></Suspense></AppShell></Protected>} />
               <Route path="/reset" element={<ResetPassword />} />

@@ -1,6 +1,7 @@
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import {
+  Activity,
   LayoutGrid,
   Globe2,
   Plane,
@@ -20,7 +21,7 @@ import { NotificationBell } from "./notifications";
 
 export const KORAUTO_URL = "https://korautomanager.biz";
 
-export const TITLES: Record<string, string> = { "/": "Dashboard", "/world": "World News", "/travel": "Travel", "/cameras": "Cameras", "/tv": "TV", "/korauto": "KORAUTO", "/korautoks": "korautoks.com" };
+export const TITLES: Record<string, string> = { "/": "Dashboard", "/world": "World News", "/travel": "Travel", "/cameras": "Cameras", "/tv": "TV", "/korauto": "KORAUTO", "/korautoks": "korautoks.com", "/liveboard": "Live Board" };
 
 const TABS = [
   { to: "/", label: "Dashboard", icon: LayoutGrid },
@@ -30,6 +31,7 @@ const TABS = [
   { to: "/tv", label: "TV", icon: Tv },
   { to: "/korauto", label: "KORAUTO", icon: CarFront },
   { to: "/korautoks", label: "korautoks.com", icon: Search },
+  { to: "/liveboard", label: "Live Board", icon: Activity },
 ] as const;
 
 /** Client-only gate: login → allowlist → content. Nothing private renders before both pass. */
