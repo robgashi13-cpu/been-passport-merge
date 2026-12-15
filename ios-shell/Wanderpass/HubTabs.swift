@@ -8,6 +8,7 @@ enum HubTab: Int, CaseIterable {
     case tv
     case korauto
     case korautoks
+    case liveboard
 
     var path: String {
         switch self {
@@ -18,6 +19,7 @@ enum HubTab: Int, CaseIterable {
         case .tv: return "/tv"
         case .korauto: return "/korauto"
         case .korautoks: return "/korautoks"
+        case .liveboard: return "/liveboard"
         }
     }
 
@@ -30,6 +32,7 @@ enum HubTab: Int, CaseIterable {
         case .tv: return "TV"
         case .korauto: return "KORAUTO"
         case .korautoks: return "korautoks.com"
+        case .liveboard: return "Live Board"
         }
     }
 
@@ -42,6 +45,7 @@ enum HubTab: Int, CaseIterable {
         case .tv: return "tv"
         case .korauto: return "car"
         case .korautoks: return "magnifyingglass"
+        case .liveboard: return "chart.bar"
         }
     }
 
@@ -54,6 +58,7 @@ enum HubTab: Int, CaseIterable {
         case .tv: return "tv.fill"
         case .korauto: return "car.fill"
         case .korautoks: return "magnifyingglass"
+        case .liveboard: return "chart.bar.fill"
         }
     }
 
